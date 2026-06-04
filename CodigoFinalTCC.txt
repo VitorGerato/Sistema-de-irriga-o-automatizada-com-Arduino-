@@ -37,10 +37,10 @@
  *   Responsável pelo controle da válvula solenóide (NUNCA LIGAR A VÁLVULA DIRETAMENTE NO ARDUINO)
  *
  * Botão Incremento:
- *   -> Pino Digital 6
+ *   -> Pino Digital 4
  *
  * Botão Decremento:
- *   -> Pino Digital 7
+ *   -> Pino Digital 3
  *
  * INSTITUIÇÃO:
  * Centro Universitário Einstein de Limeira - UniEinstein
